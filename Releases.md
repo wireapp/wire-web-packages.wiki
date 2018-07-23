@@ -11,3 +11,7 @@ If you want to create a major release which increases the version number by 1 (e
 > refactor: Change import structure (Breaking) (#1234)
 
 > refactor(core): Change import structure (#1234)
+
+**Note:** If you want to do a major update on multiple projects (with one PR), then you need to list them separated by commas:
+
+> refactor(api-client,core): Change import structure (Breaking) (#1234)
